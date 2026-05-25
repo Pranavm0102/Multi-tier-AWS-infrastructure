@@ -1,0 +1,21 @@
+# AWS credentials - NEVER commit these
+.env
+*.pem
+*.key
+infra-ids.env
+peering-ids.env
+/tmp/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
